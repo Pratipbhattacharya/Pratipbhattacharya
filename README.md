@@ -27,4 +27,4 @@
 ---
 
 ## 📫 Contact
-- Email: asylum100000@gmail.com
+- Email: bhattacharya.pratip.10@gmail.com
